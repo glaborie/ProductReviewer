@@ -1,0 +1,182 @@
+[
+  {
+    "id": "comment-1",
+    "text": "It’s incredibly frustrating – Jarvis keeps randomly misinterpreting my commands and suggesting completely unrelated things, like suggesting I order a pineapple pizza when I just asked for a weather update. Honestly, the glitches are making it almost unusable, and I’m losing patience quickly.",
+    "timestamp": "2026-04-07T08:03:20.837Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "bugs"
+    }
+  },
+  {
+    "id": "comment-2",
+    "text": "Seriously blown away by how accurate Jarvis is – it consistently nails my complex requests, pulling up the exact data and information I need without any of the frustrating “close but no cigar” responses I’ve had with other AI assistants.",
+    "timestamp": "2026-04-07T08:03:44.849Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "accuracy"
+    }
+  },
+  {
+    "id": "comment-3",
+    "text": "It’s a little sparse on the really advanced features – mostly just the basics like reminders and simple scheduling – but it’s solid for what it offers and integrates pretty well with my existing apps.",
+    "timestamp": "2026-04-07T08:04:05.665Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "features"
+    }
+  },
+  {
+    "id": "comment-4",
+    "text": "It’s incredibly frustrating trying to navigate the Jarvis interface – the menus are buried, the icons are tiny, and it feels like I’m constantly battling the system instead of working *with* it.",
+    "timestamp": "2026-04-07T08:04:27.141Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-5",
+    "text": "Seriously, I was expecting a complicated AI, but Jarvis just *works*. Setting it up was a breeze, and I was chatting with it about my grocery list within five minutes – it’s genuinely incredibly easy to use.",
+    "timestamp": "2026-04-07T08:04:51.650Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "ease of use"
+    }
+  },
+  {
+    "id": "comment-6",
+    "text": "The support team was responsive and helpful, patiently walking me through a complex setup issue until it was resolved.",
+    "timestamp": "2026-04-07T08:05:03.361Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "customer support"
+    }
+  },
+  {
+    "id": "comment-7",
+    "text": "It’s supposed to be a personal assistant, but half the features just feel like busy-work – setting timers and playing random facts isn’t exactly groundbreaking.",
+    "timestamp": "2026-04-07T08:05:20.949Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "features"
+    }
+  },
+  {
+    "id": "comment-8",
+    "text": "It’s generally pretty good, but occasionally gets a little repetitive with its phrasing and sometimes misses nuances in complex requests – still a solid improvement over just searching Google.",
+    "timestamp": "2026-04-07T08:05:38.374Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "response quality"
+    }
+  },
+  {
+    "id": "comment-9",
+    "text": "Seriously blown away by how accurate Jarvis is – it consistently nails my complex queries and remembers details from previous conversations, which is a huge time saver.",
+    "timestamp": "2026-04-07T08:05:54.024Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "accuracy"
+    }
+  },
+  {
+    "id": "comment-10",
+    "text": "Jarvis’s customer support team was responsive and helpful when I had a question about integrating it with my smart home system – they walked me through the process step-by-step and I felt like a valued user.",
+    "timestamp": "2026-04-07T08:06:17.317Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "customer support"
+    }
+  },
+  {
+    "id": "comment-11",
+    "text": "Seriously, the interface is just *intuitive*. I was expecting a clunky, complicated AI, but it’s honestly the easiest thing I’ve ever used – I figured it out within five minutes!",
+    "timestamp": "2026-04-07T08:06:39.592Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-12",
+    "text": "Seriously, the Jarvis support team is a lifesaver – they were incredibly patient and helpful when I was struggling to set up the voice commands, and they really went above and beyond to make sure I understood everything.",
+    "timestamp": "2026-04-07T08:07:02.001Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "customer support"
+    }
+  },
+  {
+    "id": "comment-13",
+    "text": "It’s a solid assistant, mostly, but I've noticed a few glitches where it misinterprets simple commands sometimes, and occasionally repeats the last instruction – nothing game-breaking, just a little frustrating when I’m trying to get a complex task done efficiently.",
+    "timestamp": "2026-04-07T08:07:31.275Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "bugs"
+    }
+  },
+  {
+    "id": "comment-14",
+    "text": "It's just… confusing. The layout feels cluttered and I’m constantly having to hunt for the right settings, making it frustrating to actually get Jarvis to do what I need.",
+    "timestamp": "2026-04-07T08:07:52.029Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-15",
+    "text": "It's just... confusing. The icons are tiny and don't always match the commands, and I’ve spent way too much time just staring at the screen trying to figure out how to make Jarvis play my music.",
+    "timestamp": "2026-04-07T08:08:17.986Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-16",
+    "text": "Seriously, the UI is just gorgeous – it’s incredibly intuitive and easy to navigate, even for someone like me who isn’t super tech-savvy. I was expecting a clunky, complicated AI, but Jarvis just *feels* right from the start.",
+    "timestamp": "2026-04-07T08:08:46.941Z",
+    "metadata": {
+      "generatedType": "positive",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-17",
+    "text": "It’s a solid assistant overall, but I’ve noticed a few glitches lately – sometimes it misinterprets commands and occasionally just freezes for a second, which is a little frustrating.",
+    "timestamp": "2026-04-07T08:09:07.236Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "bugs"
+    }
+  },
+  {
+    "id": "comment-18",
+    "text": "It’s just… confusing. The icons shift around, and I’m constantly having to hunt for what I need, which defeats the whole point of having an AI assistant in the first place.",
+    "timestamp": "2026-04-07T08:09:27.973Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-19",
+    "text": "It’s pretty straightforward to navigate, though a little more visual customization would be nice – the current layout feels a bit basic.",
+    "timestamp": "2026-04-07T08:09:41.792Z",
+    "metadata": {
+      "generatedType": "neutral",
+      "generatedTopic": "user interface"
+    }
+  },
+  {
+    "id": "comment-20",
+    "text": "It's supposed to be a personal assistant, but half the features just feel like busy-work and don’t actually *do* anything useful – like the “mood-based playlist generator” just throws random 80s songs at you.",
+    "timestamp": "2026-04-07T08:10:09.321Z",
+    "metadata": {
+      "generatedType": "negative",
+      "generatedTopic": "features"
+    }
+  }
+]

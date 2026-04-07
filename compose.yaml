@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    volumes:
+      - ./data:/usr/local/app/data
+    models:
+      llm:
+        endpoint_var: OPENAI_BASE_URL
+        model_var: LLM_MODEL
+      embeddings:
+        model_var: EMBEDDINGS_MODEL
+
+models:
+  llm:
+    model: ai/gemma3:4B-Q4_K_M
+  embeddings:
+    model: ai/mxbai-embed-large
